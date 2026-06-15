@@ -1,0 +1,25 @@
+# Personal data (auto-generated on first run)
+data/
+!data/.gitkeep
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+venv/
+.env
